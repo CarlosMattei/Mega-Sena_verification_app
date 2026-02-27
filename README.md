@@ -1,59 +1,65 @@
-# MegaSena
+# 🍀 Verificador de Resultados Mega-Sena
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.21.
+Uma aplicação web moderna e eficiente construída com **Angular 19** e **Tailwind CSS 4**, projetada para conferir seus jogos da Mega-Sena de forma rápida e intuitiva.
 
-## Development server
+## ✨ Características
 
-To start a local development server, run:
+- **Verificação Inteligente**: Compara seus números com os números sorteados e informa quantos acertos você teve.
+- **Validação de Regras**: Garante que os jogos inseridos estejam dentro das regras da Mega-Sena (6 a 10 números, sem repetições, entre 1 e 60).
+- **Design Moderno**: Interface limpa e responsiva utilizando o poder do Tailwind CSS 4.
+- **Feedback Instantâneo**: Informa imediatamente se você ganhou a SENA, QUINA, QUADRA ou quantos números acertou.
+
+## 🚀 Tecnologias Utilizadas
+
+- [Angular 19](https://angular.io/) - Framework para construção da interface robusta e modular.
+- [Tailwind CSS 4](https://tailwindcss.com/) - O mais recente framework CSS utilitário para um design moderno e veloz.
+- [TypeScript](https://www.typescriptlang.org/) - Garantia de um código mais seguro e manutenível.
+
+## 🛠️ Como Executar o Projeto
+
+### Pré-requisitos
+
+Certifique-se de ter o [Node.js](https://nodejs.org/) (versão mais recente recomendada) e o [npm](https://www.npmjs.com/) instalados em sua máquina.
+
+### Instalação
+
+1. Clone o repositório ou baixe os arquivos.
+2. Navegue até a pasta do projeto:
+   ```bash
+   cd MegaSena
+   ```
+3. Instale as dependências:
+   ```bash
+   npm install
+   ```
+
+### Servidor de Desenvolvimento
+
+Para iniciar o servidor local, execute:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Navegue para `http://localhost:4200/`. A aplicação será recarregada automaticamente se você alterar qualquer um dos arquivos de origem.
 
-## Code scaffolding
+## 🏗️ Estrutura do Projeto
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- `src/app/form`: Contém a lógica principal de validação e comparação dos jogos da Mega-Sena.
+- `src/styles.css`: Configurações globais de estilo e importação das camadas do Tailwind CSS 4.
 
-```bash
-ng generate component component-name
-```
+## 🧪 Testes
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+Para executar os testes unitários via [Karma](https://karma-runner.github.io), utilize:
 
 ```bash
 ng test
 ```
 
-## Running end-to-end tests
+## 📄 Licença
 
-For end-to-end (e2e) testing, run:
+Este projeto foi desenvolvido para fins de estudo e prática de Angular e Tailwind CSS. Sinta-se à vontade para utilizá-lo e modificá-lo.
 
-```bash
-ng e2e
-```
+---
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Desenvolvido com 🍀 utilizando Angular.

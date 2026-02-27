@@ -1,0 +1,14 @@
+<form action="mega_sena" [formGroup]="FormMegaSena"  method="post" class="flex flex-col p-5 bg-gray-50 border border-gray-400 rounded-lg gap-3 max-w-xl mx-auto">
+    <h1 class="text-center text-3xl font-bold">Mega Sena</h1>
+    <label for="numerosJogador" class="pb-1 text-gray-500">Seus Numeros</label>
+    <input type="text" class="p-2 bg-gray-100 rounded-md drop-shadow-[0_3px_0px_rgba(0,0,0,0.25)] border border-gray-400 color-black" formControlName="numerosJogador">
+    <label for="numerosMegaSena" class="pb-1 text-gray-500">Numeros da mega sena</label>
+    <input type="text" class="p-2 bg-gray-100 drop-shadow-[0_3px_0px_rgba(0,0,0,0.25)] rounded-md border border-gray-400 color-black" formControlName="numerosMegaSena">
+
+    
+    <button type="submit" (click)="verificarResultado()" class="bg-green-800 shadow-[inset_0_-5px_0px_rgba(0,73,20,1)] text-white p-5 rounded-xl border-none">Calcular</button>
+    
+    <div class="resultado">
+        <p class="text-center text-2xl font-bold text-gray-700">{{ resultado }}</p>
+    </div>
+</form>
